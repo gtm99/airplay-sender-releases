@@ -1,0 +1,7 @@
+{
+  "versionCode": 26120223,
+  "versionName": "1.2.26120223",
+  "apk": "apk/airplay-sender-1.2.26120223.apk",
+  "size": 2468504,
+  "notes": "- Much smaller app (about 2.4 MB)\n- Sound presets: Bass boost, Voice clarity, Bright, Night mode\n- In-app updates: new versions install from Settings > Updates or the banner on the main screen\n\nComing from the old test build? Uninstall it once first (it was signed with a different key)."
+}
