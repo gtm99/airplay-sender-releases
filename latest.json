@@ -1,7 +1,19 @@
 {
-  "versionCode": 26120300,
-  "versionName": "1.2.26120300",
-  "apk": "apk/airplay-sender-1.2.26120300.apk",
-  "size": 2468504,
-  "notes": "- Shows the installed version under the app name on the main screen\n- Test release for the in-app updater"
+  "versionCode": 29937624,
+  "versionName": "1.2.29937624",
+  "apk": "apk/airplay-sender-1.2.29937624.apk",
+  "size": 2489884,
+  "notes": "- Checks for updates every time you open the app\n- Shows a popup when a new version is out, with a change log of everything new since your version\n- Install straight from the popup, or tap Later",
+  "changelog": [
+    {
+      "versionCode": 29937624,
+      "versionName": "1.2.29937624",
+      "notes": "- Checks for updates every time you open the app\n- Shows a popup when a new version is out, with a change log of everything new since your version\n- Install straight from the popup, or tap Later"
+    },
+    {
+      "versionCode": 26120300,
+      "versionName": "1.2.26120300",
+      "notes": "- Shows the installed version under the app name on the main screen\n- Test release for the in-app updater"
+    }
+  ]
 }
