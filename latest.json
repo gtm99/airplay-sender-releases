@@ -1,10 +1,15 @@
 {
-  "versionCode": 29937636,
-  "versionName": "1.2.29937636",
-  "apk": "apk/airplay-sender-1.2.29937636.apk",
-  "size": 2514396,
-  "notes": "New\n• Multi-room: tick several speakers and they all play in sync\n• Add or remove a speaker while music is playing, just tap it\n• Favourites: star a speaker to keep it at the top, even when it's off\n• Share a song, playlist or video link from Spotify or YouTube to the app to play it on your speakers\n\nImproved\n• Sound quality tip in Settings → Sound\n• Wording is no longer game-specific",
+  "versionCode": 29937646,
+  "versionName": "1.2.29937646",
+  "apk": "apk/airplay-sender-1.2.29937646.apk",
+  "size": 2537320,
+  "notes": "New\n• Video mode: sound keeps up with YouTube and other videos (delay cut from about 2 s to about half a second). Switch it on under the volume slider\n• Volume for each speaker: tap the tune icon on a speaker to balance rooms\n• Delay for each speaker: line up speakers that play slightly ahead or behind\n• Quick Settings tile: start or stop streaming from the pull-down menu (add \"Stream audio\" when editing your tiles)\n\nImproved\n• Change log in this popup is now laid out in sections with bullet points",
   "changelog": [
+    {
+      "versionCode": 29937646,
+      "versionName": "1.2.29937646",
+      "notes": "New\n• Video mode: sound keeps up with YouTube and other videos (delay cut from about 2 s to about half a second). Switch it on under the volume slider\n• Volume for each speaker: tap the tune icon on a speaker to balance rooms\n• Delay for each speaker: line up speakers that play slightly ahead or behind\n• Quick Settings tile: start or stop streaming from the pull-down menu (add \"Stream audio\" when editing your tiles)\n\nImproved\n• Change log in this popup is now laid out in sections with bullet points"
+    },
     {
       "versionCode": 29937636,
       "versionName": "1.2.29937636",
