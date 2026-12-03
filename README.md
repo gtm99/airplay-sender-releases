@@ -1,16 +1,13 @@
 # AirPlay Sender
 
-**Latest version: 1.2.26120223**
+**Latest version: 1.2.26120300**
 
-### [⬇ Download the latest APK](apk/airplay-sender-1.2.26120223.apk?raw=1)
+### [⬇ Download the latest APK](apk/airplay-sender-1.2.26120300.apk?raw=1)
 
 Install it once on your Android phone. After that the app updates itself:
 open **Settings → Updates**, or tap **Install update** on the banner when a new version is out.
 
-What's new in 1.2.26120223:
+What's new in 1.2.26120300:
 
-- Much smaller app (about 2.4 MB)
-- Sound presets: Bass boost, Voice clarity, Bright, Night mode
-- In-app updates: new versions install from Settings > Updates or the banner on the main screen
-
-Coming from the old test build? Uninstall it once first (it was signed with a different key).
+- Shows the installed version under the app name on the main screen
+- Test release for the in-app updater
