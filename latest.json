@@ -3,22 +3,22 @@
   "versionName": "1.2.29937636",
   "apk": "apk/airplay-sender-1.2.29937636.apk",
   "size": 2514396,
-  "notes": "Play on several speakers at once (multi-room): tick more than one speaker, and tap a speaker while playing to add or remove it. Star your favourite speakers to keep them at the top, even when they are off. Share a song, playlist or video link from Spotify or YouTube to the app to play it on your speakers. New sound quality tip in Settings. Wording is no longer game-specific.",
+  "notes": "New\n• Multi-room: tick several speakers and they all play in sync\n• Add or remove a speaker while music is playing, just tap it\n• Favourites: star a speaker to keep it at the top, even when it's off\n• Share a song, playlist or video link from Spotify or YouTube to the app to play it on your speakers\n\nImproved\n• Sound quality tip in Settings → Sound\n• Wording is no longer game-specific",
   "changelog": [
     {
       "versionCode": 29937636,
       "versionName": "1.2.29937636",
-      "notes": "Play on several speakers at once (multi-room): tick more than one speaker, and tap a speaker while playing to add or remove it. Star your favourite speakers to keep them at the top, even when they are off. Share a song, playlist or video link from Spotify or YouTube to the app to play it on your speakers. New sound quality tip in Settings. Wording is no longer game-specific."
+      "notes": "New\n• Multi-room: tick several speakers and they all play in sync\n• Add or remove a speaker while music is playing, just tap it\n• Favourites: star a speaker to keep it at the top, even when it's off\n• Share a song, playlist or video link from Spotify or YouTube to the app to play it on your speakers\n\nImproved\n• Sound quality tip in Settings → Sound\n• Wording is no longer game-specific"
     },
     {
       "versionCode": 29937624,
       "versionName": "1.2.29937624",
-      "notes": "- Checks for updates every time you open the app\n- Shows a popup when a new version is out, with a change log of everything new since your version\n- Install straight from the popup, or tap Later"
+      "notes": "New\n• Checks for updates every time you open the app\n• Popup when a new version is out, with a change log of everything new since your version\n• Install straight from the popup, or tap Later"
     },
     {
       "versionCode": 26120300,
       "versionName": "1.2.26120300",
-      "notes": "- Shows the installed version under the app name on the main screen\n- Test release for the in-app updater"
+      "notes": "New\n• Installed version shown under the app name\n\nOther\n• Test release for the in-app updater"
     }
   ]
 }
